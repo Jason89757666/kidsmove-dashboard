@@ -1,0 +1,17 @@
+Measure_Type,Indicator,NSW,VIC,QLD,SA,WA,TAS,NT,ACT
+Estimate,Underweight,99.8,74.0,73.3,18.4,32.3,4.2,3.2,7.5
+Estimate,Normal,860.2,680.8,512.7,174.1,295.2,57.1,17.7,47.1
+Estimate,Overweight / Obese,324.7,267.6,286.5,80.8,123.2,22.6,10.5,17.9
+Estimate,Average measured Body Mass Index,19.5,19.5,20.2,19.8,19.5,19.6,19.8,19.3
+Estimate,Median measured Body Mass Index,18.4,18.7,19.3,19.0,18.6,18.3,18.5,18.2
+RSE,Underweight,18.5,20.8,23.3,20.6,22.0,39.6,31.2,18.0
+RSE,Normal,3.6,5.2,5.3,4.6,3.9,4.8,7.8,4.4
+RSE,Overweight / Obese,9.1,13.2,8.7,9.6,8.3,11.7,12.2,9.4
+RSE,Average measured Body Mass Index,1.1,1.4,1.1,1.1,1.2,1.5,2.1,1.0
+RSE,Median measured Body Mass Index,0.9,1.2,1.4,1.5,1.4,1.3,1.7,1.4
+Proportion,Underweight,7.7,7.2,8.3,6.7,7.2,4.9,10.0,10.4
+Proportion,Normal,66.4,66.3,58.3,63.3,65.8,67.0,56.0,65.3
+Proportion,Overweight / Obese,25.1,26.0,32.6,29.4,27.5,26.5,33.3,24.8
+MoE,Underweight,2.8,2.9,3.8,2.7,3.1,3.8,6.1,3.6
+MoE,Normal,4.7,6.7,6.0,5.6,5.0,6.3,8.5,5.6
+MoE,Overweight / Obese,4.5,6.7,5.5,5.5,4.4,6.0,7.9,4.6
