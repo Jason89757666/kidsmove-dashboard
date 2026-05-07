@@ -500,7 +500,7 @@ def main():
         )
     with h_mid:
         labels = [f"👤  {c['name']}, {c['age']} y" for c in children]
-        chosen = st.radio("", labels, horizontal=True,
+        chosen = st.radio("Select child profile", labels, horizontal=True,
                           label_visibility="collapsed", key="profile_sel")
         cidx   = labels.index(chosen)
         st.session_state["selected_child"] = cidx
@@ -551,7 +551,7 @@ def main():
             "<i>(optional — helps explain the data later)</i></p>",
             unsafe_allow_html=True,
         )
-        note_sel = st.radio("", list(NOTE_TAGS.keys()),
+        note_sel = st.radio("Note tag", list(NOTE_TAGS.keys()),
                             horizontal=True, label_visibility="collapsed")
         note = NOTE_TAGS[note_sel]
         if note == "__custom__":
